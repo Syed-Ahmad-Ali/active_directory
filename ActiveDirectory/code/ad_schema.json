@@ -1,0 +1,30 @@
+{
+
+    "domain": "addds.com",
+
+    "groups" :[
+        {
+            "name": "Employees"
+        }
+    ],
+
+    "users":[
+
+        {
+            "name": "Alice Lice",
+            "password": "P@ssworda",
+            "groups": [
+                "Employees"
+            ]
+        },
+
+        {
+            "name": "Bob ob",
+            "password": "P@sswordb",
+            "groups": [
+                "Employees"
+            ]
+        }
+    ]
+
+}
